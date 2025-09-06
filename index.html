@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explore Indian Life Travel Agency</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#">Explore Indian Life</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link text-primary fw-semibold active" href="#destinations">Destinations</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-primary fw-semibold" href="#packages">Packages</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-primary fw-semibold" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a href="#booking" class="btn btn-primary ms-3 px-4">Book Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="container text-center py-5 my-5">
+    <h1 class="display-3 fw-bold text-primary mb-3">
+      Discover Incredible India
+    </h1>
+    <p class="lead text-muted mb-4">
+      Explore breathtaking Indian destinations with curated travel packages.
+    </p>
+    <a href="#booking" class="btn btn-lg btn-primary px-5">Plan Your Trip</a>
+  </section>
+
+  <!-- Destinations Section -->
+  <section id="destinations" class="container py-5">
+    <h2 class="text-center text-primary fw-bold mb-5">Top Destinations</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm rounded-4 border-0 h-100">
+          <img src="agra.png" alt="Agra" class="card-img-top rounded-top-4" />
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Agra, Uttar Pradesh</h5>
+            <p class="card-text text-muted">
+              Visit the iconic Taj Mahal — a symbol of eternal love and architectural wonder.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm rounded-4 border-0 h-100">
+          <img src="jaipur.png" alt="Jaipur" class="card-img-top rounded-top-4" />
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Jaipur, Rajasthan</h5>
+            <p class="card-text text-muted">
+              Explore the Pink City’s royal palaces, forts, and vibrant bazaars.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm rounded-4 border-0 h-100">
+          <img src="kerala.png" alt="Kerala" class="card-img-top rounded-top-4" />
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Kerala Backwaters</h5>
+            <p class="card-text text-muted">
+              Relax on tranquil houseboats drifting through lush greenery and calm waters.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages Section -->
+  <section id="packages" class="container py-5">
+    <h2 class="section-title">Travel Packages</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Heritage Explorer</h3>
+        <p class="price">₹40,000</p>
+        <ul class="features">
+          <li>6-day cultural tour</li>
+          <li>Guided heritage walks</li>
+          <li>Breakfast & dinner included</li>
+        </ul>
+        <a href="#booking" class="btn-outline">Select Heritage</a>
+      </div>
+
+      <div class="card">
+        <h3>Adventure Trails</h3>
+        <p class="price">₹70,000</p>
+        <ul class="features">
+          <li>10-day trekking & safari</li>
+          <li>Adventure sports</li>
+          <li>All meals included</li>
+        </ul>
+        <a href="#booking" class="btn-outline">Select Adventure</a>
+      </div>
+
+      <div class="card">
+        <h3>Luxury Retreat</h3>
+        <p class="price">₹1,20,000</p>
+        <ul class="features">
+          <li>12-day luxury stay</li>
+          <li>5-star hotels & spas</li>
+          <li>Private chauffeur & guide</li>
+        </ul>
+        <a href="#booking" class="btn-outline">Select Luxury</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="container py-5">
+    <h2 class="text-center text-primary fw-bold mb-4">Book Your Trip</h2>
+    <form class="mx-auto" style="max-width: 480px;">
+      <div class="mb-3">
+        <label for="name" class="form-label fw-semibold">Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Rahul Sharma" required />
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label fw-semibold">Email address</label>
+        <input
+          type="email"
+          class="form-control"
+          id="email"
+          placeholder="you@example.com"
+          required
+        />
+      </div>
+      <div class="mb-3">
+        <label for="phone" class="form-label fw-semibold">Phone Number</label>
+        <input
+  type="tel"
+  class="form-control"
+  id="phone"
+  placeholder="+91 98765 43210"
+  pattern="^\+91\s?[0-9]{5}\s?[0-9]{5}$"
+  title="Enter a valid Indian number like +91 98765 43210"
+  required
+/>
+
+      </div>
+      <div class="mb-3">
+        <label for="package" class="form-label fw-semibold">Select Package</label>
+        <select class="form-select" id="package" required>
+          <option value="" selected disabled>Select a package</option>
+          <option value="heritage">Heritage Explorer - ₹40,000</option>
+          <option value="adventure">Adventure Trails - ₹70,000</option>
+          <option value="luxury">Luxury Retreat - ₹1,20,000</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Book Now</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-white text-center text-muted py-4 mt-auto shadow-sm">
+    <div class="container">
+      <p>
+        Contact us: <a href="mailto:info@exploreindianlife.in" class="text-primary fw-semibold">info@exploreindianlife.in</a> |
+        Phone: +91 98765 43210
+      </p>
+      <small>&copy; 2025 Explore Indian Life. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+
+  <script>
+  document.querySelector("form").addEventListener("submit", function (e) {
+    e.preventDefault(); // stop default submit
+    alert("✅ Thank you! Your booking is confirmed.");
+    this.reset(); // clear form after submission
+  });
+</script>
+
+</body>
+</html>
